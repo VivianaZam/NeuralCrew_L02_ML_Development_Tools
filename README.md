@@ -5,5 +5,6 @@ This repository contains the files currently received for the Neural Crew L02 Ma
 ## Files Currently Included
 - Viviana Zamora
 - Patrick Ray
+- Dustin Mastrota
 
 Files from the remaining group members will be added if received.
